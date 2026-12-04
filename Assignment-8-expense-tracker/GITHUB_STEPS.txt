@@ -1,0 +1,39 @@
+GITHUB PUSH - STEP BY STEP
+
+A. Create a GitHub repository
+1. Sign in to https://github.com using your official account.
+2. Click the + icon (top right) -> New repository.
+3. Repository name: use a simple name such as assignment-8-expense-tracker.
+4. Choose Public or Private as instructed by your teacher.
+5. Do NOT tick "Add a README" (your project already has one).
+6. Click Create repository. Keep the page open.
+
+B. Open your project in VS Code
+1. Extract the ZIP.
+2. Open VS Code -> File -> Open Folder -> select the extracted project folder.
+3. Open Terminal -> New Terminal.
+4. Run: npm install
+5. Test the project with the npm run command in README.md, then stop it with Ctrl+C.
+
+C. Push to GitHub
+Run these commands one by one in the VS Code terminal, from the project folder.
+   git init
+   git add .
+   git commit -m "Initial version"
+   git branch -M main
+   git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+   git push -u origin main
+
+IMPORTANT:
+- Replace YOUR-USERNAME and YOUR-REPOSITORY with your real GitHub username and repository name.
+- If Git says "remote origin already exists", run:
+  git remote set-url origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+  Then run: git push -u origin main
+- If Git asks you to sign in, complete the GitHub browser sign-in.
+- Never upload passwords, API secrets, or private keys.
+- For Assignment 10, do not commit your personal API key. The app stores the key in your browser's localStorage.
+- For Assignment 9, include db.json in your repository. Run JSON Server and Vite in separate terminals.
+D. Verify
+1. Refresh your GitHub repository page.
+2. Check that src, package.json, README.md and other project files are visible.
+3. Copy the repository URL. The deployed project URL is a separate thing; GitHub repository URL alone is not a live deployment URL.
