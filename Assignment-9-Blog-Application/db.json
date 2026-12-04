@@ -1,0 +1,12 @@
+{
+  "blogs": [
+    {
+      "title": "My First Blog",
+      "content": "Hello everyone!\n\nWelcome to my first blog. I am excited to share my thoughts and experiences through this platform.\n\nTechnology has become an important part of our daily lives. It helps us learn new skills, communicate with people, and explore new opportunities.\n\nAs a BCA student, I enjoy learning about web development, programming, and new technologies. I believe that learning something new every day helps us grow and become better.\n\nThis is just the beginning of my blogging journey. I hope to share more interesting stories, ideas, and experiences in the future.\n\nThank you for reading my first blog!",
+      "author": "Sumistha",
+      "image": "",
+      "createdAt": "2026-12-04",
+      "id": 1
+    }
+  ]
+}
